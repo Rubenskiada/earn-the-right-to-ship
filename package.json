@@ -1,0 +1,13 @@
+{
+  "name": "earn-the-right-to-ship",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Codegeist 2026: approval rights unlock only after a quiz on past incidents, with a confidence record per change request.",
+  "dependencies": {
+    "@forge/api": "latest",
+    "@forge/bridge": "latest",
+    "@forge/kvs": "latest",
+    "@forge/react": "latest",
+    "@forge/resolver": "latest"
+  }
+}

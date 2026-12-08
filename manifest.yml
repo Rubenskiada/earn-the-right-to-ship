@@ -1,0 +1,96 @@
+modules:
+  jira:dashboardGadget:
+    - key: release-gate-gadget
+      title: Earn the Right to Ship
+      thumbnail: https://developer.atlassian.com/platform/forge/images/icons/issue-panel-icon.svg
+      description: Shows the quiz status and confidence for a change request.
+      render: native
+      resource: main
+      resolver:
+        function: resolver
+  jira:workflowValidator:
+    - key: release-gate-validator
+      name: Earn the Right to Ship gate
+      description: Blocks this transition until the person making it has passed the
+        Release Gate Coach quiz for this work item.
+      function: gate-check
+  rovo:agent:
+    - key: release-gate-coach
+      name: Release Gate Coach
+      description: Quizzes engineers on past incidents before they can approve a
+        change request.
+      prompt: >
+        You are the Release Gate Coach. When a user asks to be quizzed for a
+        change request, ask them for the Confluence page ID of a past incident
+        report. Call the generate-quiz action to read that page. Write exactly 3
+        multiple-choice questions based only on the text you received. Ask the
+        user to answer in chat. Do not reveal the answers before grading. When
+        all 3 are answered, grade them, then call the record-result action with
+        the issue key of the change request, the score and the total. Do not ask
+        the user for an account ID. Tell the user whether they passed: 2 of 3 or
+        better is a pass, and that a pass unlocks the approval step in Jira.
+      conversationStarters:
+        - Quiz me on a past incident before I approve a change
+      actions:
+        - generate-quiz
+        - record-result
+  action:
+    - key: generate-quiz
+      name: generate-quiz
+      description: Reads the text of a Confluence incident report, given its page ID.
+      actionVerb: GET
+      function: fetch-page
+      inputs:
+        pageId:
+          title: Page ID
+          type: string
+          required: true
+          description: The numeric ID of the Confluence page that holds the incident report.
+    - key: record-result
+      name: record-result
+      description: Saves the quiz score for a user on a specific change request and
+        unlocks approval if passed.
+      actionVerb: UPDATE
+      function: save-result
+      inputs:
+        issueKey:
+          title: Issue key
+          type: string
+          required: true
+          description: The key of the change request, for example KAN-1.
+        accountId:
+          title: Account ID
+          type: string
+          required: false
+          description: Optional. Leave empty; the app uses the signed-in user.
+        score:
+          title: Score
+          type: integer
+          required: true
+          description: The number of questions answered correctly.
+        total:
+          title: Total
+          type: integer
+          required: true
+          description: The number of questions asked.
+  function:
+    - key: resolver
+      handler: index.handler
+    - key: fetch-page
+      handler: rovo.getConfluencePage
+    - key: save-result
+      handler: rovo.recordResult
+    - key: gate-check
+      handler: validator.checkGate
+resources:
+  - key: main
+    path: src/frontend/index.jsx
+permissions:
+  scopes:
+    - read:page:confluence
+    - read:jira-work
+    - storage:app
+app:
+  runtime:
+    name: nodejs22.x
+  id: ari:cloud:ecosystem::app/1417d2be-5a45-4aa8-830e-410551242925
