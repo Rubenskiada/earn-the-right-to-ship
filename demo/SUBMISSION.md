@@ -16,7 +16,8 @@ Deadline: **Tuesday 22 December 2026, 12:00 pm Pacific (22:00 in GMT+2)**. Aim t
 - [x] On codegeist2026.devpost.com, click **Join hackathon**, then **Enter a submission**
 - [x] Paste in each section below, choose the category and the Best Agents bonus prize, and add the video, installation and GitHub links
 - [x] Submit (9 December 2026): https://devpost.com/software/earn-the-right-to-ship. It can still be edited until the deadline.
-- [ ] Optional: test the installation link on a site where the app isn't installed yet
+- [x] Test the installation link on a site where the app isn't installed yet (9 December 2026, rubenaronica.atlassian.net: production build installed in Jira and Confluence, and the "Earn the Right to Ship gate" validator is offered in Jira workflows. The Confluence install failed once and worked on retry.)
+- [x] Gallery images on Devpost (`docs/images/cover.png`, `docs/images/architecture.png`)
 
 ---
 
