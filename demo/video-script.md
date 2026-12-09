@@ -4,9 +4,9 @@ Target length: about 3 minutes. Record at 1080p with the browser at full width. 
 
 ## Before you record
 
-1. **Use a fresh work item.** REL-1 already holds your passing result, so its gate is open. Create **REL-2** in the REL space, with the same title: "Change request: swap capacitor C12 from 100 µF to 220 µF". Set it to Backlog and priority Critical. The quiz result is saved per work item and per person, so REL-2 starts locked.
+1. **Use REL-2.** It is ready on the demo site (https://one-atlas-qkuz.atlassian.net/browse/REL-2): same title, in Backlog, and still locked. REL-1 already holds your pass, so don't use it. If you need another take after passing on REL-2, create REL-3 the same way.
 2. **Pick the right agent.** Ours is now called **Earn the Right to Ship Coach**. The demo site also has an unrelated agent called "Release Gate Coach"; don't use that one.
-3. **Do one practice run** on a third work item, so you know what Rovo will ask. Rovo writes new questions each time, so the exact wording will change.
+3. **Do one practice run** on a third work item, so you know what Rovo will ask. Rovo writes new questions each time, so the exact wording will change. The incident page ID is **3604482**.
 4. Have these tabs open, in this order:
    - the Confluence incident page (page 3604482);
    - REL-2 in Jira;
@@ -78,6 +78,24 @@ Target length: about 3 minutes. Record at 1080p with the browser at full width. 
 > Your incident reports already hold the lessons. Earn the Right to Ship makes sure people learn them before they ship."
 
 ---
+
+## How to record (Windows 11, free)
+
+Use **Clipchamp**, which comes with Windows 11 (Start menu > Clipchamp).
+
+1. **Record.** Create a new video, then choose **Record & create > Screen** (or **Screen and camera** if you want your face in a corner). Pick the browser window, turn your microphone on, and record each scene as a separate clip. Short clips are easier to redo.
+2. **Voice.** If you'd rather not speak, record the screen without sound, then use **Text to speech** in Clipchamp and paste each scene's "Say" text. Pick one clear English voice and use it for every scene.
+3. **Edit.** Put the clips in order and cut out waiting, such as Rovo thinking or pages loading. Add a title card at the start: "Earn the Right to Ship: approval you earn by learning from past incidents". Keep the total **under 5 minutes**; about 3 is ideal.
+4. **Music.** Use none, or only Clipchamp's royalty-free stock music. The rules forbid copyrighted music.
+5. **Export** at 1080p.
+
+## Upload to YouTube
+
+1. Go to studio.youtube.com and click **Create > Upload videos**.
+2. Title: "Earn the Right to Ship: Codegeist 2026". In the description, add the GitHub link: https://github.com/Rubenskiada/earn-the-right-to-ship
+3. Choose **No, it's not made for kids**.
+4. Visibility: **Public**. The rules require a public video; unlisted doesn't count.
+5. Copy the video link into the "Demo video" field in `demo/SUBMISSION.md` and on Devpost.
 
 ## Shot list (quick reference)
 
