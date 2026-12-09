@@ -57,7 +57,7 @@ const App = () => {
   return (
     <Stack space="space.200">
       <Heading as="h2">Earn the Right to Ship</Heading>
-      <Text>Enter a work item key, then pass the quiz with the Release Gate Coach in Rovo to unlock approval.</Text>
+      <Text>Enter a work item key, then pass the quiz with the Earn the Right to Ship Coach in Rovo to unlock approval.</Text>
 
       <Inline space="space.100" alignBlock="center">
         <Textfield
@@ -98,7 +98,7 @@ const App = () => {
             <Text>
               {passed
                 ? 'This engineer has passed the quiz. Approval may proceed.'
-                : 'Approval stays locked until the engineer passes the quiz with the Release Gate Coach.'}
+                : 'Approval stays locked until the engineer passes the quiz with the Earn the Right to Ship Coach.'}
             </Text>
           </SectionMessage>
         </Stack>

@@ -21,6 +21,6 @@ export async function checkGate(event, context) {
 
   return {
     result: false,
-    errorMessage: `Approval locked for ${issueKey}. Ask the Release Gate Coach in Rovo to quiz you on a past incident, and score at least 2 of 3 to unlock this step.`,
+    errorMessage: `Approval locked for ${issueKey}. Ask the Earn the Right to Ship Coach in Rovo to quiz you on a past incident, and score at least 2 of 3 to unlock this step.`,
   };
 }

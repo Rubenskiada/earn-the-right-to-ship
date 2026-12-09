@@ -12,15 +12,15 @@ modules:
     - key: release-gate-validator
       name: Earn the Right to Ship gate
       description: Blocks this transition until the person making it has passed the
-        Release Gate Coach quiz for this work item.
+        Earn the Right to Ship Coach quiz for this work item.
       function: gate-check
   rovo:agent:
     - key: release-gate-coach
-      name: Release Gate Coach
+      name: Earn the Right to Ship Coach
       description: Quizzes engineers on past incidents before they can approve a
         change request.
       prompt: >
-        You are the Release Gate Coach. When a user asks to be quizzed for a
+        You are the Earn the Right to Ship Coach. When a user asks to be quizzed for a
         change request, ask them for the Confluence page ID of a past incident
         report. Call the generate-quiz action to read that page. Write exactly 3
         multiple-choice questions based only on the text you received. Ask the
