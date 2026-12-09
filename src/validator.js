@@ -1,4 +1,5 @@
 import { kvs } from '@forge/kvs';
+import { gateKey } from './gate';
 
 // Jira workflow validator: the transition only goes through if the person
 // making it has passed the quiz for this work item.
@@ -14,7 +15,7 @@ export async function checkGate(event, context) {
     };
   }
 
-  const record = await kvs.get(`gate:${issueKey}:${accountId}`);
+  const record = await kvs.get(gateKey(issueKey, accountId));
   if (record?.passed === true) {
     return { result: true };
   }

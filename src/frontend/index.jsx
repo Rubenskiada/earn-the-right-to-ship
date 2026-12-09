@@ -24,7 +24,7 @@ const App = () => {
 
   useEffect(() => {
     if (!issueKey || !accountId) return;
-    invoke('getStatus', { issueKey, accountId }).then(setRecord);
+    invoke('getStatus', { issueKey }).then(setRecord);
   }, [issueKey, accountId]);
 
   const loadItem = () => {
@@ -47,7 +47,7 @@ const App = () => {
       setMessage('Enter a number from 0 to 100.');
       return;
     }
-    const updated = await invoke('setConfidence', { issueKey, accountId, confidence: value });
+    const updated = await invoke('setConfidence', { issueKey, confidence: value });
     setRecord(updated);
     setMessage('Confidence saved.');
   };

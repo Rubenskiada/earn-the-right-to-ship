@@ -26,8 +26,10 @@ modules:
         multiple-choice questions based only on the text you received. Ask the
         user to answer in chat. Do not reveal the answers before grading. When
         all 3 are answered, grade them, then call the record-result action with
-        the issue key of the change request, the score and the total. Do not ask
-        the user for an account ID. Tell the user whether they passed: 2 of 3 or
+        the issue key of the change request, the score and the total. Call
+        record-result only once per quiz, and only after grading real answers.
+        Do not ask the user for an account ID. If record-result returns an
+        error, tell the user what it says. Tell the user whether they passed: 2 of 3 or
         better is a pass, and that a pass unlocks the approval step in Jira.
       conversationStarters:
         - Quiz me on a past incident before I approve a change
@@ -48,8 +50,8 @@ modules:
           description: The numeric ID of the Confluence page that holds the incident report.
     - key: record-result
       name: record-result
-      description: Saves the quiz score for a user on a specific change request and
-        unlocks approval if passed.
+      description: Saves the signed-in user's quiz score on a specific change request
+        and unlocks approval if passed. Requires a quiz started with generate-quiz.
       actionVerb: UPDATE
       function: save-result
       inputs:
@@ -58,11 +60,6 @@ modules:
           type: string
           required: true
           description: The key of the change request, for example KAN-1.
-        accountId:
-          title: Account ID
-          type: string
-          required: false
-          description: Optional. Leave empty; the app uses the signed-in user.
         score:
           title: Score
           type: integer
