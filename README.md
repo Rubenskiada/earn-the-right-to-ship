@@ -32,7 +32,7 @@ Scopes: `read:page:confluence`, `read:jira-work`, `storage:app`.
 
 **You need:** an Atlassian Cloud site with Jira, Confluence and Rovo turned on. A free Forge developer site from `forge site provision` works.
 
-1. **Install the app** from the installation link on the Devpost page. Install it into both **Jira** and **Confluence** on the same site.
+1. **Install the app** from the installation link on the Devpost page. Install it into both **Jira** and **Confluence** on the same site. The app is registered as **Keelwise**, so that is the name you'll see on the install screen.
 2. **Create the incident page.** In Confluence, create a page and paste in the text of [demo/incident-report.md](demo/incident-report.md), or use any real incident report. Publish it, and note the **page ID**: the number after `/pages/` in the page URL.
 3. **Create a company-managed Jira space** (project). App validators can't be added to team-managed spaces; this is a Jira limitation.
 4. **Turn on the gate.** In the space, go to **Space settings > Workflows**, edit the workflow, and select the transition into **Done**. Add a validator, choose **Earn the Right to Ship gate**, then save and publish the workflow.

@@ -95,7 +95,7 @@ Atlassian Forge, Rovo agents, Rovo actions, Jira workflow validators, Confluence
 ## Testing instructions (for the "how to test" field)
 
 1. Use an Atlassian Cloud site with Jira, Confluence and Rovo. A Forge developer site (`forge site provision`) works.
-2. Install the app from the installation link into both Jira and Confluence.
+2. Install the app from the installation link into both Jira and Confluence. It is registered as **Keelwise**, so that is the name on the install screen.
 3. In Confluence, create a page with any incident report. Sample text is in `demo/incident-report.md` in the repo. Note the page ID from the URL.
 4. Create a **company-managed** Jira space. Team-managed spaces can't use app validators.
 5. In the space's workflow, select the transition into Done, add the validator **Earn the Right to Ship gate**, and publish.
