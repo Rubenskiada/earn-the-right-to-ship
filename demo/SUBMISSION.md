@@ -1,6 +1,6 @@
 # Devpost submission text
 
-Copy each section into the matching field on the Devpost "Enter a Submission" form. Fill in the items marked TODO.
+Copy each section into the matching field on the Devpost "Enter a Submission" form.
 
 ## Checklist
 
@@ -10,8 +10,9 @@ Deadline: **Tuesday 22 December 2026, 12:00 pm Pacific (22:00 in GMT+2)**. Aim t
 - [x] Installation link created (Jira and Confluence, sharing with anyone)
 - [x] Public GitHub repo with README, license, privacy policy and terms
 - [x] Demo work item REL-2 ready on the demo site
-- [ ] Record the video (see `demo/video-script.md`)
-- [ ] Upload it to YouTube as **Public** and paste the link below
+- [x] Record the video (3:00, 1080p)
+- [x] Upload it to YouTube (link below)
+- [ ] Switch the YouTube video from **Unlisted** to **Public**. The rules require a public video.
 - [ ] On codegeist2026.devpost.com, click **Join hackathon**, then **Enter a submission**
 - [ ] Paste in each section below, choose the category and the Best Agents bonus prize, and add the video, installation and GitHub links
 - [ ] Submit, then open your project page to check the video plays and the links work
@@ -43,7 +44,9 @@ It installs into Jira and Confluence. The app is registered as Keelwise.
 
 ## Demo video
 
-TODO: paste the public YouTube link.
+https://youtu.be/hzA0lZSnSZU
+
+Currently unlisted. Switch it to Public in YouTube Studio before submitting.
 
 ## Code
 
